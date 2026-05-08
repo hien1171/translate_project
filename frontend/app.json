@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "translation-chat-mvp",
+    "slug": "translation-chat-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "jsEngine": "hermes",
+    "android": {
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}
