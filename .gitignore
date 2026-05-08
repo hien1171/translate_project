@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Node / Expo
+node_modules/
+.expo/
+.expo-shared/
+web-build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
